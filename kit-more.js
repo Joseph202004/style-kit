@@ -1,4 +1,4 @@
-/* UI Lab — Health (tracker cards) and Float (soft-shadow studio kit) styles. Extension for kit.js */
+/* Style kits — Health (tracker cards) and Float (soft-shadow studio kit) styles. Extension for kit.js */
 (window.KIT_EXT = window.KIT_EXT || []).push(({ add, I, P, av, STYLES, addCat, onInit, $, $$ }) => {
 
 Object.assign(P, {

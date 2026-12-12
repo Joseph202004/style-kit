@@ -1,4 +1,4 @@
-/* UI Lab — Round style + Bento components (rounded white cards, pill controls, greyscale data). Extension for kit.js */
+/* Style kits — Round style + Bento components (rounded white cards, pill controls, greyscale data). Extension for kit.js */
 (window.KIT_EXT = window.KIT_EXT || []).push(({ add, I, P, STYLES, addCat, $, $$ }) => {
 
 Object.assign(P, {

@@ -1,4 +1,4 @@
-/* UI Lab — Ops style: enterprise operations app with named agents (extension for kit.js) */
+/* Style kits — Ops style: enterprise operations app with named agents (extension for kit.js) */
 (window.KIT_EXT = window.KIT_EXT || []).push(({ add, I, P, STYLES, addCat, onInit, $, $$ }) => {
 
 Object.assign(P, {
