@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# gallery page lives outside this repo
+index.html
+app.js
+styles.css

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Lab — Style kits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css?v=6">
+<link rel="stylesheet" href="kit-ops.css?v=6">
+<link rel="stylesheet" href="kit-more.css?v=6">
+<link rel="stylesheet" href="kit-bento.css?v=6">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="kit.html"><span class="logo"><span></span><span></span><span></span></span>UI Lab</a>
+  <span class="crumb-sep">/</span><span style="font-weight:500">Style kits</span>
+  <a class="back" href="index.html" id="galleryLink" hidden>← Gallery</a>
+  <div class="viewseg"><button data-view="glance" class="on">Glance</button><button data-view="kit">Kit</button><button data-view="compare">Compare</button><button data-view="tokens">Tokens</button></div>
+</header>
+<div class="picker" id="picker"></div>
+<main id="main"></main>
+<script src="kit-more.js?v=6"></script>
+<script src="kit-bento.js?v=6"></script>
+<script src="kit-ops.js?v=6"></script>
+<script src="kit.js?v=6"></script>
+<script>fetch('index.html', { method: 'HEAD' }).then(r => { if (r.ok) document.getElementById('galleryLink').hidden = false; }).catch(() => {});</script>
+</body>
+</html>
